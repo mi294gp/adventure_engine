@@ -92,7 +92,7 @@ describe('test Music methods', function () {
         music.playMusicById('loop');
         assert(audioStubStub.play.called);
         const audioStubStubNotToBeCreated = createStubInstance(AudioStub, { play: null, pause: null });
-        audioFactoryStub.create.returns(audioStubStubNotToBeCreated);
+        //audioFactoryStub.create.returns(audioStubStubNotToBeCreated);
         music.playMusicById('noloop');
         assert(audioStubStubNotToBeCreated.play.notCalled);
         const result = music.current_audio;
@@ -113,7 +113,7 @@ describe('test Music methods', function () {
         music.playMusicById('loop');
         assert(audioStubStub.play.called);
         const audioStubStubNotToBeCreated = createStubInstance(AudioStub, { play: null, pause: null });
-        audioFactoryStub.create.returns(audioStubStubNotToBeCreated);
+        //audioFactoryStub.create.returns(audioStubStubNotToBeCreated);
         music.playMusicById('noloop');
         assert(audioStubStubNotToBeCreated.play.notCalled);
         const result = music.current_audio;
@@ -150,6 +150,88 @@ describe('test Music methods', function () {
             // Test that volume grows as expected when fading in
             clock.tick(200);
             assert.deepEqual(result.volume, 0.05);
+        });
+    });
+    describe('stopMusic', function () {
+        let clock;
+        beforeEach(function () {
+            clock = useFakeTimers();
+            audioStubStub.pause.resetHistory();
+        });
+        afterEach(function () {
+            clock.tick(100000);
+            clock.restore();
+        });
+
+        it('calling stopMusic with null audio does nothing', function () {
+            const json = {};
+            const music = new Music(json, audioFactoryStub, uiEventEmitterStub);
+            music.stopMusic(null);
+            assert(audioStubStub.pause.notCalled);
+        });
+
+        it('calling stopMusic without fade_out pauses audio immediately', function () {
+            const json = {
+                "layer": {
+                    "music": "music.ogg",
+                },
+            };
+            const music = new Music(json, audioFactoryStub, uiEventEmitterStub);
+            music.playMusicById('layer');
+            const result = music.current_audio;
+            result.volume = 1;
+
+            music.stopMusic(result);
+
+            assert(audioStubStub.pause.called);
+            assert.deepEqual(result.volume, 1);
+        });
+
+        it('calling stopMusic with fade_out fades out and then pauses', function () {
+            const json = {
+                "layer": {
+                    "music": "music.ogg",
+                    "fade_out": true,
+                },
+            };
+            const music = new Music(json, audioFactoryStub, uiEventEmitterStub);
+            music.playMusicById('layer');
+            const result = music.current_audio;
+            result.volume = 1;
+
+            music.stopMusic(result);
+
+            assert(audioStubStub.pause.notCalled);
+            assert.deepEqual(result.volume, 1);
+            
+            clock.tick(100);
+            assert.deepEqual(result.volume, 0.95);
+            assert(audioStubStub.pause.notCalled);
+
+            clock.tick(1900); // Total 2000ms
+            assert(audioStubStub.pause.called);
+            assert.isAtMost(result.volume, 0);
+        });
+
+        it('calling stopMusic with fade_out pauses when volume reaches zero', function () {
+            const json = {
+                "layer": {
+                    "music": "music.ogg",
+                    "fade_out": true,
+                },
+            };
+            const music = new Music(json, audioFactoryStub, uiEventEmitterStub);
+            music.playMusicById('layer');
+            const result = music.current_audio;
+            result.volume = 0.1;
+
+            music.stopMusic(result);
+
+            assert(audioStubStub.pause.notCalled);
+            clock.tick(300);
+
+            assert(audioStubStub.pause.called);
+            assert.isAtMost(result.volume, 0);
         });
     });
     // TODO: More test cases

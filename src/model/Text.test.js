@@ -53,6 +53,12 @@ describe('Test Text getText function', function() {
         var result = text.getText('object', 'key2');
         assert.deepEqual(result, 'Fallback default examine entry missing from texts.json!');
     });
+    it('getText returns master default examine when called for nonexisting object', function() {
+        var json = "{\"object\": {\"key1\": \"Hello\", \"examine\": \"The examine text\", \"name\": \"ObjectName\"}, \"default\": {\"examine\": \"Default examine\"}}";
+        var text = new Text(JSON.parse(json));
+        var result = text.getText('nonExistingObject', 'key2');
+        assert.deepEqual(result, 'Default examine');
+    });
 });
 
 describe('Test Text setText function', function() {
