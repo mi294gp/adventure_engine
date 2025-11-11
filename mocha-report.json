@@ -1,0 +1,1206 @@
+{
+  "stats": {
+    "suites": 22,
+    "tests": 66,
+    "passes": 66,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-11T14:18:11.725Z",
+    "end": "2025-11-11T14:18:11.754Z",
+    "duration": 29
+  },
+  "tests": [
+    {
+      "title": "should call listener when event is emitted",
+      "fullTitle": "EventEmitter should call listener when event is emitted",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should call all listeners for an event",
+      "fullTitle": "EventEmitter should call all listeners for an event",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not fail if emitting an event with no listeners",
+      "fullTitle": "EventEmitter should not fail if emitting an event with no listeners",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should log debug message if no listeners for event",
+      "fullTitle": "EventEmitter should log debug message if no listeners for event",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not call listeners for other events",
+      "fullTitle": "EventEmitter should not call listeners for other events",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns the target category set in constructor",
+      "fullTitle": "Test DefaultInteractionResolver returns the target category set in constructor",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns default examine when no click commands are found from Interactions",
+      "fullTitle": "Test DefaultInteractionResolver returns default examine when no click commands are found from Interactions",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns default examine when Interactions.getCommands returns undefied",
+      "fullTitle": "Test DefaultInteractionResolver returns default examine when Interactions.getCommands returns undefied",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns something from Interactions for click",
+      "fullTitle": "Test DefaultInteractionResolver returns something from Interactions for click",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns default monologue for item use when no commands are found from Interactions",
+      "fullTitle": "Test DefaultInteractionResolver returns default monologue for item use when no commands are found from Interactions",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns something from Interactions for item use",
+      "fullTitle": "Test DefaultInteractionResolver returns something from Interactions for item use",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return the single click command",
+      "fullTitle": "Test Interactions will return the single click command",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Interactions.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return null when json lookup fails",
+      "fullTitle": "Test Interactions will return null when json lookup fails",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Interactions.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return null when json lookup produces no result",
+      "fullTitle": "Test Interactions will return null when json lookup produces no result",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Interactions.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns the name of the object if it exists",
+      "fullTitle": "Test Text getName function returns the name of the object if it exists",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns empty string if the name of the object is not found",
+      "fullTitle": "Test Text getName function returns empty string if the name of the object is not found",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns examine text of the object if called without specific key",
+      "fullTitle": "Test Text getText function getText returns examine text of the object if called without specific key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns specific text for the object when called with specific key",
+      "fullTitle": "Test Text getText function getText returns specific text for the object when called with specific key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns object default text when called with nonexisting key for the object",
+      "fullTitle": "Test Text getText function getText returns object default text when called with nonexisting key for the object",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns default master examine when called with nonexisting key for the object and no default text for the object exists",
+      "fullTitle": "Test Text getText function getText returns default master examine when called with nonexisting key for the object and no default text for the object exists",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns error text if default section is missing from texts.json",
+      "fullTitle": "Test Text getText function getText returns error text if default section is missing from texts.json",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns error text if default section is there but the examine key is missing from texts.json",
+      "fullTitle": "Test Text getText function getText returns error text if default section is there but the examine key is missing from texts.json",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns master default examine when called for nonexisting object",
+      "fullTitle": "Test Text getText function getText returns master default examine when called for nonexisting object",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "setText successfully sets text to existing object with new key",
+      "fullTitle": "Test Text setText function setText successfully sets text to existing object with new key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "setText successfully sets text to existing object with existing key",
+      "fullTitle": "Test Text setText function setText successfully sets text to existing object with existing key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "setText successfully sets text to new object with new key",
+      "fullTitle": "Test Text setText function setText successfully sets text to new object with new key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will not return true if validator returns false",
+      "fullTitle": "Test Intersection will not return true if validator returns false",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if the items do not overlap at all",
+      "fullTitle": "Test Intersection will return false if the items do not overlap at all",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if the items fully overlap",
+      "fullTitle": "Test Intersection will return true if the items fully overlap",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true without validators (empty array) and if the items fully overlap",
+      "fullTitle": "Test Intersection will return true without validators (empty array) and if the items fully overlap",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true without validators (null) and if the items fully overlap",
+      "fullTitle": "Test Intersection will return true without validators (null) and if the items fully overlap",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target has excluded category",
+      "fullTitle": "Test CategoryValidator will return false if target has excluded category",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target has excluded category (multiple excluded categories)",
+      "fullTitle": "Test CategoryValidator will return false if target has excluded category (multiple excluded categories)",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if target has no excluded category",
+      "fullTitle": "Test CategoryValidator will return true if target has no excluded category",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target category is undefined",
+      "fullTitle": "Test CategoryValidator will return false if target category is undefined",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if no excluded categories are set (null) and category is defined",
+      "fullTitle": "Test CategoryValidator will return true if no excluded categories are set (null) and category is defined",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if no excluded categories are set (empty array) and category is defined",
+      "fullTitle": "Test CategoryValidator will return true if no excluded categories are set (empty array) and category is defined",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if target has visibility",
+      "fullTitle": "Test VisibilityValidator will return true if target has visibility",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\VisibilityValidator.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target has no visibility",
+      "fullTitle": "Test VisibilityValidator will return false if target has no visibility",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\VisibilityValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build item from data",
+      "fullTitle": "Test ItemBuilder build item from data",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\items\\konvadata\\ItemBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build full items data with two items",
+      "fullTitle": "Test ItemsBuilder build full items data with two items",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\items\\konvadata\\ItemsBuilder.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "create() constructs an Audio with the given filename and returns it",
+      "fullTitle": "Test AudioFactory create() constructs an Audio with the given filename and returns it",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\AudioFactory.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling play for undefined music does play music or crash",
+      "fullTitle": "test Music methods calling play for undefined music does play music or crash",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling play for undefined music when playing by id lets previous audio keep playing",
+      "fullTitle": "test Music methods calling play for undefined music when playing by id lets previous audio keep playing",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starting music without loop, fade_in or fade_out data will not have loop, fade_in or fade_out",
+      "fullTitle": "test Music methods starting music without loop, fade_in or fade_out data will not have loop, fade_in or fade_out",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starting music with explicit false for loop, fade_in and fade_out in data will not fave loop, fade_in or fade_out",
+      "fullTitle": "test Music methods starting music with explicit false for loop, fade_in and fade_out in data will not fave loop, fade_in or fade_out",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "in two subsequent rooms with same music, respect if the second room implicitly sets looping to false",
+      "fullTitle": "test Music methods in two subsequent rooms with same music, respect if the second room implicitly sets looping to false",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "in two subsequent rooms with same music, respect if the second room explicitly sets looping to false",
+      "fullTitle": "test Music methods in two subsequent rooms with same music, respect if the second room explicitly sets looping to false",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starting music with loop, fade_in and fade_out in data have all of loop, fade_in and fade_out",
+      "fullTitle": "test Music methods fades starting music with loop, fade_in and fade_out in data have all of loop, fade_in and fade_out",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic with null audio does nothing",
+      "fullTitle": "test Music methods stopMusic calling stopMusic with null audio does nothing",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic without fade_out pauses audio immediately",
+      "fullTitle": "test Music methods stopMusic calling stopMusic without fade_out pauses audio immediately",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic with fade_out fades out and then pauses",
+      "fullTitle": "test Music methods stopMusic calling stopMusic with fade_out fades out and then pauses",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic with fade_out pauses when volume reaches zero",
+      "fullTitle": "test Music methods stopMusic calling stopMusic with fade_out pauses when volume reaches zero",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should handle play_music event by calling playMusic",
+      "fullTitle": "test Music event management should handle play_music event by calling playMusic",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should handle play_music_by_id event by calling playMusicById",
+      "fullTitle": "test Music event management should handle play_music_by_id event by calling playMusicById",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build sequence with two slides",
+      "fullTitle": "Test SequenceBuilder build sequence with two slides",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SequenceBuilder.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build full sequence data with two sequences",
+      "fullTitle": "Test SequencesBuilder build full sequence data with two sequences",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SequencesBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from only text, build text and rect wrapped in group",
+      "fullTitle": "Test sequence SlideBuilder from only text, build text and rect wrapped in group",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from only imageSrc, it should build an image",
+      "fullTitle": "Test sequence SlideBuilder from only imageSrc, it should build an image",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from text and image, build text and image wrapped in group",
+      "fullTitle": "Test sequence SlideBuilder from text and image, build text and image wrapped in group",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from no text or imageSrc, it should build a rect",
+      "fullTitle": "Test sequence SlideBuilder from no text or imageSrc, it should build a rect",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "it should build expected JSON object with Text data",
+      "fullTitle": "Test sequence TextBuilder it should build expected JSON object with Text data",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\TextBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "Lätkäzombit secret will should not have a hit region",
+      "fullTitle": "Test filtering for hit regions for Konva shapes Lätkäzombit secret will should not have a hit region",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\hitregion\\HitRegionFilter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "Default non-Image Shape should not have a hit region",
+      "fullTitle": "Test filtering for hit regions for Konva shapes Default non-Image Shape should not have a hit region",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\hitregion\\HitRegionFilter.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "Non-excluded Image should have a hit region",
+      "fullTitle": "Test filtering for hit regions for Konva shapes Non-excluded Image should have a hit region",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\hitregion\\HitRegionFilter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should add children to the specified layer",
+      "fullTitle": "Test stage LayerChildAdder should add children to the specified layer",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\konvadata\\LayerChildAdder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [],
+  "passes": [
+    {
+      "title": "should call listener when event is emitted",
+      "fullTitle": "EventEmitter should call listener when event is emitted",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should call all listeners for an event",
+      "fullTitle": "EventEmitter should call all listeners for an event",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not fail if emitting an event with no listeners",
+      "fullTitle": "EventEmitter should not fail if emitting an event with no listeners",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should log debug message if no listeners for event",
+      "fullTitle": "EventEmitter should log debug message if no listeners for event",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not call listeners for other events",
+      "fullTitle": "EventEmitter should not call listeners for other events",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\events\\EventEmitter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns the target category set in constructor",
+      "fullTitle": "Test DefaultInteractionResolver returns the target category set in constructor",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns default examine when no click commands are found from Interactions",
+      "fullTitle": "Test DefaultInteractionResolver returns default examine when no click commands are found from Interactions",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns default examine when Interactions.getCommands returns undefied",
+      "fullTitle": "Test DefaultInteractionResolver returns default examine when Interactions.getCommands returns undefied",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns something from Interactions for click",
+      "fullTitle": "Test DefaultInteractionResolver returns something from Interactions for click",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns default monologue for item use when no commands are found from Interactions",
+      "fullTitle": "Test DefaultInteractionResolver returns default monologue for item use when no commands are found from Interactions",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns something from Interactions for item use",
+      "fullTitle": "Test DefaultInteractionResolver returns something from Interactions for item use",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\DefaultInteractionResolver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return the single click command",
+      "fullTitle": "Test Interactions will return the single click command",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Interactions.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return null when json lookup fails",
+      "fullTitle": "Test Interactions will return null when json lookup fails",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Interactions.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return null when json lookup produces no result",
+      "fullTitle": "Test Interactions will return null when json lookup produces no result",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Interactions.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns the name of the object if it exists",
+      "fullTitle": "Test Text getName function returns the name of the object if it exists",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns empty string if the name of the object is not found",
+      "fullTitle": "Test Text getName function returns empty string if the name of the object is not found",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns examine text of the object if called without specific key",
+      "fullTitle": "Test Text getText function getText returns examine text of the object if called without specific key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns specific text for the object when called with specific key",
+      "fullTitle": "Test Text getText function getText returns specific text for the object when called with specific key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns object default text when called with nonexisting key for the object",
+      "fullTitle": "Test Text getText function getText returns object default text when called with nonexisting key for the object",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns default master examine when called with nonexisting key for the object and no default text for the object exists",
+      "fullTitle": "Test Text getText function getText returns default master examine when called with nonexisting key for the object and no default text for the object exists",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns error text if default section is missing from texts.json",
+      "fullTitle": "Test Text getText function getText returns error text if default section is missing from texts.json",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns error text if default section is there but the examine key is missing from texts.json",
+      "fullTitle": "Test Text getText function getText returns error text if default section is there but the examine key is missing from texts.json",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "getText returns master default examine when called for nonexisting object",
+      "fullTitle": "Test Text getText function getText returns master default examine when called for nonexisting object",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "setText successfully sets text to existing object with new key",
+      "fullTitle": "Test Text setText function setText successfully sets text to existing object with new key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "setText successfully sets text to existing object with existing key",
+      "fullTitle": "Test Text setText function setText successfully sets text to existing object with existing key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "setText successfully sets text to new object with new key",
+      "fullTitle": "Test Text setText function setText successfully sets text to new object with new key",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\model\\Text.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will not return true if validator returns false",
+      "fullTitle": "Test Intersection will not return true if validator returns false",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if the items do not overlap at all",
+      "fullTitle": "Test Intersection will return false if the items do not overlap at all",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if the items fully overlap",
+      "fullTitle": "Test Intersection will return true if the items fully overlap",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true without validators (empty array) and if the items fully overlap",
+      "fullTitle": "Test Intersection will return true without validators (empty array) and if the items fully overlap",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true without validators (null) and if the items fully overlap",
+      "fullTitle": "Test Intersection will return true without validators (null) and if the items fully overlap",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\Intersection.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target has excluded category",
+      "fullTitle": "Test CategoryValidator will return false if target has excluded category",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target has excluded category (multiple excluded categories)",
+      "fullTitle": "Test CategoryValidator will return false if target has excluded category (multiple excluded categories)",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if target has no excluded category",
+      "fullTitle": "Test CategoryValidator will return true if target has no excluded category",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target category is undefined",
+      "fullTitle": "Test CategoryValidator will return false if target category is undefined",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if no excluded categories are set (null) and category is defined",
+      "fullTitle": "Test CategoryValidator will return true if no excluded categories are set (null) and category is defined",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if no excluded categories are set (empty array) and category is defined",
+      "fullTitle": "Test CategoryValidator will return true if no excluded categories are set (empty array) and category is defined",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\CategoryValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return true if target has visibility",
+      "fullTitle": "Test VisibilityValidator will return true if target has visibility",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\VisibilityValidator.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "will return false if target has no visibility",
+      "fullTitle": "Test VisibilityValidator will return false if target has no visibility",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\intersection\\VisibilityValidator.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build item from data",
+      "fullTitle": "Test ItemBuilder build item from data",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\items\\konvadata\\ItemBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build full items data with two items",
+      "fullTitle": "Test ItemsBuilder build full items data with two items",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\items\\konvadata\\ItemsBuilder.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "create() constructs an Audio with the given filename and returns it",
+      "fullTitle": "Test AudioFactory create() constructs an Audio with the given filename and returns it",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\AudioFactory.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling play for undefined music does play music or crash",
+      "fullTitle": "test Music methods calling play for undefined music does play music or crash",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling play for undefined music when playing by id lets previous audio keep playing",
+      "fullTitle": "test Music methods calling play for undefined music when playing by id lets previous audio keep playing",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starting music without loop, fade_in or fade_out data will not have loop, fade_in or fade_out",
+      "fullTitle": "test Music methods starting music without loop, fade_in or fade_out data will not have loop, fade_in or fade_out",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starting music with explicit false for loop, fade_in and fade_out in data will not fave loop, fade_in or fade_out",
+      "fullTitle": "test Music methods starting music with explicit false for loop, fade_in and fade_out in data will not fave loop, fade_in or fade_out",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "in two subsequent rooms with same music, respect if the second room implicitly sets looping to false",
+      "fullTitle": "test Music methods in two subsequent rooms with same music, respect if the second room implicitly sets looping to false",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "in two subsequent rooms with same music, respect if the second room explicitly sets looping to false",
+      "fullTitle": "test Music methods in two subsequent rooms with same music, respect if the second room explicitly sets looping to false",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starting music with loop, fade_in and fade_out in data have all of loop, fade_in and fade_out",
+      "fullTitle": "test Music methods fades starting music with loop, fade_in and fade_out in data have all of loop, fade_in and fade_out",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic with null audio does nothing",
+      "fullTitle": "test Music methods stopMusic calling stopMusic with null audio does nothing",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic without fade_out pauses audio immediately",
+      "fullTitle": "test Music methods stopMusic calling stopMusic without fade_out pauses audio immediately",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic with fade_out fades out and then pauses",
+      "fullTitle": "test Music methods stopMusic calling stopMusic with fade_out fades out and then pauses",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calling stopMusic with fade_out pauses when volume reaches zero",
+      "fullTitle": "test Music methods stopMusic calling stopMusic with fade_out pauses when volume reaches zero",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should handle play_music event by calling playMusic",
+      "fullTitle": "test Music event management should handle play_music event by calling playMusic",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should handle play_music_by_id event by calling playMusicById",
+      "fullTitle": "test Music event management should handle play_music_by_id event by calling playMusicById",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\music\\Music.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build sequence with two slides",
+      "fullTitle": "Test SequenceBuilder build sequence with two slides",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SequenceBuilder.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "build full sequence data with two sequences",
+      "fullTitle": "Test SequencesBuilder build full sequence data with two sequences",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SequencesBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from only text, build text and rect wrapped in group",
+      "fullTitle": "Test sequence SlideBuilder from only text, build text and rect wrapped in group",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from only imageSrc, it should build an image",
+      "fullTitle": "Test sequence SlideBuilder from only imageSrc, it should build an image",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from text and image, build text and image wrapped in group",
+      "fullTitle": "Test sequence SlideBuilder from text and image, build text and image wrapped in group",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "from no text or imageSrc, it should build a rect",
+      "fullTitle": "Test sequence SlideBuilder from no text or imageSrc, it should build a rect",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\SlideBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "it should build expected JSON object with Text data",
+      "fullTitle": "Test sequence TextBuilder it should build expected JSON object with Text data",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\sequence\\konvadata\\TextBuilder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "Lätkäzombit secret will should not have a hit region",
+      "fullTitle": "Test filtering for hit regions for Konva shapes Lätkäzombit secret will should not have a hit region",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\hitregion\\HitRegionFilter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "Default non-Image Shape should not have a hit region",
+      "fullTitle": "Test filtering for hit regions for Konva shapes Default non-Image Shape should not have a hit region",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\hitregion\\HitRegionFilter.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "Non-excluded Image should have a hit region",
+      "fullTitle": "Test filtering for hit regions for Konva shapes Non-excluded Image should have a hit region",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\hitregion\\HitRegionFilter.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should add children to the specified layer",
+      "fullTitle": "Test stage LayerChildAdder should add children to the specified layer",
+      "file": "C:\\Users\\matus\\adventure_engine\\src\\view\\stage\\konvadata\\LayerChildAdder.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

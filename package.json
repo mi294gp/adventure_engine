@@ -40,7 +40,7 @@
   },
   "scripts": {
     "prepare": "husky",
-    "test": "mocha \"src/**/*.test.js\" --ignore \"./public/**/*.test.js\" --ignore \"./node_modules/**/*.test.js\"",
+    "test": "mocha \"src/**/*.test.js\" --reporter json --ignore \"./public/**/*.test.js\" --ignore \"./node_modules/**/*.test.js\" > mocha-report.json",
     "coverage": "c8 --reporter=lcov --reporter=text npm run test",
     "start": "http-server",
     "build": "./node_modules/.bin/rollup --config --configBuild",
